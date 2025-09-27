@@ -1,0 +1,4 @@
+ppdemdef ppdemo
+ppdemo.exe
+ppdemo.map /map
+c:\lib\kernel c:\lib\windows c:\lib\gdi c:\lib\slibc c:\lib\pushpull
